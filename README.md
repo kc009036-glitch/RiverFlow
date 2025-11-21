@@ -54,7 +54,7 @@ A modern Stack Overflow clone built with Next.js, TypeScript, and Appwrite. Rive
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/dev0jha/RiverFlow.git
+   git clone https://github.com/kc009036-glitch/RiverFlow.git
    cd RiverFlow
    ```
 
@@ -219,8 +219,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **Developer**: [dev0jha](https://github.com/dev0jha)
-- **Repository**: [RiverFlow](https://github.com/dev0jha/RiverFlow)
+- **Developer**: [kc009036-glitch](https://github.com/kc009036-glitch)
+- **Repository**: [RiverFlow](https://github.com/kc009036-glitch/RiverFlow)
 
 ---
 
